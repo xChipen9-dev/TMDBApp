@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="md_bg">#0B0F19</color>
+    <color name="md_surface">#121A2A</color>
+    <color name="md_card">#141E30</color>
+
+    <color name="md_primary">#7C4DFF</color>
+    <color name="md_secondary">#FF4D8D</color>
+
+    <color name="md_text">#E8EAED</color>
+    <color name="md_text_muted">#AAB0BE</color>
+
+</resources>

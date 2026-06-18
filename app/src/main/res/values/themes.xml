@@ -1,0 +1,49 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.TMDBApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorPrimaryVariant">@color/md_primary</item>
+        <item name="colorSecondary">@color/md_secondary</item>
+
+        <item name="android:windowBackground">@color/md_bg</item>
+        <item name="android:statusBarColor">@color/md_bg</item>
+        <item name="android:navigationBarColor">@color/md_card</item>
+
+        <item name="colorSurface">@color/md_card</item>
+        <item name="colorOnSurface">@color/md_text</item>
+        <item name="colorOnBackground">@color/md_text</item>
+
+        <item name="android:textColorPrimary">@color/md_text</item>
+        <item name="android:textColorSecondary">@color/md_text_muted</item>
+        <item name="android:textColorHint">@color/md_text_muted</item>
+
+    </style>
+
+    <style name="Theme.TMDBApp" parent="Base.Theme.TMDBApp" />
+
+    <style name="CustomBottomSheetDialog" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CustomBottomSheetStyle</item>
+    </style>
+
+    <style name="CustomBottomSheetStyle" parent="Widget.MaterialComponents.BottomSheet.Modal">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.MyBottomSheet</item>
+        <item name="backgroundTint">@color/md_card</item>
+    </style>
+
+    <style name="ShapeAppearance.MyBottomSheet" parent="">
+        <item name="cornerFamilyTopLeft">rounded</item>
+        <item name="cornerFamilyTopRight">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+    </style>
+
+    <style name="CircleAvatar">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">999dp</item>
+    </style>
+
+
+
+
+</resources>

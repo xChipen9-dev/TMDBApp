@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ordenar por"
+            android:textColor="@color/md_text"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/spOrdenSeguimiento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_spinner_tmdb"
+            android:padding="14dp"
+            android:textColor="@color/md_text"
+            android:textColorHint="@color/md_text_muted"
+            android:hint="Selecciona orden" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Rango de fechas"
+            android:textColor="@color/md_text"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/edtFechaDesde"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_spinner_tmdb"
+            android:hint="Desde (yyyy-MM-dd)"
+            android:padding="14dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:textColor="@color/md_text"
+            android:textColorHint="@color/md_text_muted" />
+
+        <EditText
+            android:id="@+id/edtFechaHasta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_spinner_tmdb"
+            android:hint="Hasta (yyyy-MM-dd)"
+            android:padding="14dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:textColor="@color/md_text"
+            android:textColorHint="@color/md_text_muted" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Rango de puntuación"
+            android:textColor="@color/md_text"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/edtRatingMin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_spinner_tmdb"
+            android:hint="Puntuación mínima"
+            android:inputType="numberDecimal"
+            android:padding="14dp"
+            android:textColor="@color/md_text"
+            android:textColorHint="@color/md_text_muted" />
+
+        <EditText
+            android:id="@+id/edtRatingMax"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_spinner_tmdb"
+            android:hint="Puntuación máxima"
+            android:inputType="numberDecimal"
+            android:padding="14dp"
+            android:textColor="@color/md_text"
+            android:textColorHint="@color/md_text_muted" />
+
+    </LinearLayout>
+
+</ScrollView>

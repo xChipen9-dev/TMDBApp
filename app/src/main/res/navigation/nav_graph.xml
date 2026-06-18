@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listFragment">
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="com.example.tmdbapp.ui.list.ListFragment"
+        android:label="Explorar">
+        <action
+            android:id="@+id/action_listFragment_to_detalleFragment"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="com.example.tmdbapp.ui.detalle.DetalleFragment"
+        android:label="Detalle">
+        <action
+            android:id="@+id/action_detalleFragment_to_recomendacionesFragment"
+            app:destination="@id/recomendacionesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pendientesFragment"
+        android:name="com.example.tmdbapp.ui.pendientes.PendientesFragment"
+        android:label="Pendientes">
+        <action
+            android:id="@+id/action_pendientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/seguimientoFragment"
+        android:name="com.example.tmdbapp.ui.seguimiento.SeguimientoFragment"
+        android:label="Seguimiento">
+        <action
+            android:id="@+id/action_seguimiento_to_add"
+            app:destination="@id/addSeguimientoFragment" />
+        <action
+            android:id="@+id/action_seguimiento_to_seguimientoDetalle"
+            app:destination="@id/seguimientoDetalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addSeguimientoFragment"
+        android:name="com.example.tmdbapp.ui.seguimiento.add.AddSeguimientoFragment"
+        android:label="Añadir seguimiento" />
+
+    <fragment
+        android:id="@+id/seguimientoDetalleFragment"
+        android:name="com.example.tmdbapp.ui.seguimiento.detalle.SeguimientoDetalleFragment"
+        android:label="Detalle seguimiento" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.tmdbapp.ui.settings.SettingsFragment"
+        android:label="Ajustes" />
+
+    <fragment
+        android:id="@+id/recomendacionesFragment"
+        android:name="com.example.tmdbapp.ui.recomendaciones.RecomendacionesFragment"
+        android:label="Recomendaciones" />
+
+</navigation>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "446856825977",
+    "project_id": "tmdbapp2",
+    "storage_bucket": "tmdbapp2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446856825977:android:4fdbe78dbc3f79bfcd98a8",
+        "android_client_info": {
+          "package_name": "com.example.tmdbapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBldJmw-2s5BdvX6ClEJrgk4904aPMqbhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

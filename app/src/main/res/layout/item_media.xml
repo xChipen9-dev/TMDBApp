@@ -1,0 +1,113 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="3dp"
+    app:cardUseCompatPadding="true"
+    app:cardPreventCornerOverlap="true"
+    app:cardBackgroundColor="@color/md_card"
+    app:strokeWidth="1dp"
+    app:strokeColor="#1FFFFFFF">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="260dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imgPoster"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/app_name"
+            app:shapeAppearanceOverlay="@style/RoundedPoster" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/gradient_bottom" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnAdd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_margin="10dp"
+
+            app:fabCustomSize="40dp"
+            app:useCompatPadding="false"
+            app:ensureMinTouchTargetSize="false"
+
+            app:srcCompat="@drawable/ic_add"
+            app:tint="@android:color/white"
+            app:backgroundTint="#66000000"
+            app:maxImageSize="20dp"
+
+            android:padding="0dp"
+            android:contentDescription="Añadir a pendientes" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/txtTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/md_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipYear"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textColor="@android:color/white"
+                    android:clickable="false"
+                    android:focusable="false"
+                    app:checkedIconVisible="false"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="#66000000"
+                    app:chipStrokeColor="#22FFFFFF"
+                    app:chipStrokeWidth="1dp"
+                    app:chipCornerRadius="999dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="⭐ 0.0"
+                    android:textColor="@android:color/white"
+                    android:clickable="false"
+                    android:focusable="false"
+                    app:checkedIconVisible="false"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="#66000000"
+                    app:chipStrokeColor="#22FFFFFF"
+                    app:chipStrokeWidth="1dp"
+                    app:chipCornerRadius="999dp" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>
